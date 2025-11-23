@@ -1,0 +1,8 @@
+node_modules/
+backend/database.sqlite
+backend/.env
+*.log
+.DS_Store
+frontend/build/
+frontend/.env
+
